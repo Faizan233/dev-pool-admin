@@ -1,0 +1,4 @@
+.vercel
+
+# Local copy of shared dir (copied for Vercel deploy)
+/shared
